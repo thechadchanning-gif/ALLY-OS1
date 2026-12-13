@@ -253,7 +253,7 @@ public partial class MainWindow
         }).ToList();
         if (_scanning) Note("Oyunlar taranıyor…");
         else if (games.Count == 0) Note("Bu kategoride oyun yok.");
-        Row(games.Select(Tile).ToArray());
+        Row(games.Select(g => Tile(g)).ToArray());
     }
 
     // ---------- Apps ----------
