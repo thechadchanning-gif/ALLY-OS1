@@ -1,0 +1,20 @@
+﻿ALLY OS - KULLANIM KOŞULLARI VE İZİNLER
+
+ALLY OS kişisel kullanım için sunulur, olduğu gibi ve garanti verilmeden sağlanır.
+KAWS, ASUS, ROG, Xbox, Steam ve Epic Games ile bağlantılı değildir.
+
+ALLY OS'un yapabildikleri:
+- Yüklü oyunların listesini okur (Steam, Epic, Xbox, GOG).
+- Ses ve parlaklığı değiştirir.
+- Sen açarsan görev çubuğunu gizler (geri alınır).
+- Sen açarsan Windows ile birlikte başlar.
+- Açılışta GitHub üzerinden güncelleme denetler (kapatılabilir).
+- Yalnızca sen onaylarsan winget ile uygulama kurar veya güncelleme yükler.
+
+Yapmadıkları:
+- Windows kabuğunu, sistem dosyalarını veya Xbox tam ekran deneyimini değiştirmez.
+- Oyunlarını veya kişisel dosyalarını silmez.
+- Kurulum için yönetici izni istemez.
+
+Kaldırma: Ayarlar > Uygulamalar > Yüklü uygulamalar > ALLY OS > Kaldır.
+Ayarların %LOCALAPPDATA%\AllyOS klasöründe kalır.
