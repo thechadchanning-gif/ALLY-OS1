@@ -1,0 +1,37 @@
+name: ALLY OS kurulum
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  setup:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    env:
+      VERSION: 1.0.${{ github.run_number }}
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: ALLY-OS-kaynak/AllyOS
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - run: choco upgrade innosetup -y --no-progress
+      - name: Derle
+        run: ./build.ps1 -Version $env:VERSION -UpdateRepo $env:GITHUB_REPOSITORY
+      - name: Test
+        run: ./installer/test.ps1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-ciktisi
+          path: ALLY-OS-kaynak/AllyOS/test-output
+          if-no-files-found: ignore
+      - name: Yayinla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "v$env:VERSION" dist/ALLY-OS-SETUP.exe --title "ALLY OS $env:VERSION" --notes "Indir ve cift tikla." --latest
