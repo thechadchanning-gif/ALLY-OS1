@@ -1,0 +1,11 @@
+OK: kurulum
+OK: uygulama dosyasi
+OK: masaustu kisayolu
+OK: otomatik baslatma kaydi
+OK: butun ekranlar aciliyor
+OK: ekran goruntuleri
+OK: normal acilis 15 saniye calisiyor
+OK: acilista yakalanmamis hata yok
+OK: kaldirma uygulamayi kapatti
+OK: dosyalar kaldirildi
+OK: baslangic kaydi silindi

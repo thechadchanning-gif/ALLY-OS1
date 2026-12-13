@@ -1,0 +1,82 @@
+  Determining projects to restore...
+  Restored D:\a\ALLY-OS1\ALLY-OS1\ALLY-OS\AllyOS\src\AllyOS\AllyOS.csproj (in 9.32 sec).
+  AllyOS -> D:\a\ALLY-OS1\ALLY-OS1\ALLY-OS\AllyOS\src\AllyOS\bin\Release\net10.0-windows10.0.19041.0\win-x64\AllyOS.dll
+  AllyOS -> D:\a\ALLY-OS1\ALLY-OS1\ALLY-OS\AllyOS\publish\
+Inno Setup 6 Command-Line Compiler
+Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+Portions Copyright (C) 2001-2004 Alex Yackimoff. All rights reserved.
+https://www.innosetup.com
+
+Compiler engine version: Inno Setup 6.7.1
+Non-commercial use only
+
+Preprocessing
+   Reading file: C:\Program Files (x86)\Inno Setup 6\ISPPBuiltins.iss
+Parsing [Setup] section, line 7
+Parsing [Setup] section, line 8
+Parsing [Setup] section, line 9
+Parsing [Setup] section, line 10
+Parsing [Setup] section, line 11
+Parsing [Setup] section, line 12
+Parsing [Setup] section, line 13
+Parsing [Setup] section, line 14
+Parsing [Setup] section, line 15
+Parsing [Setup] section, line 16
+Parsing [Setup] section, line 17
+Parsing [Setup] section, line 18
+Parsing [Setup] section, line 19
+Parsing [Setup] section, line 20
+Parsing [Setup] section, line 21
+Parsing [Setup] section, line 22
+Parsing [Setup] section, line 23
+Parsing [Setup] section, line 24
+Parsing [Setup] section, line 25
+Parsing [Setup] section, line 26
+Parsing [Setup] section, line 28
+Parsing [Setup] section, line 32
+Parsing [Setup] section, line 33
+Parsing [Setup] section, line 34
+Parsing [Setup] section, line 35
+Creating output directory: D:\a\ALLY-OS1\ALLY-OS1\ALLY-OS\AllyOS\dist
+Reading file (LicenseFile)
+Reading file (WizardImageFile)
+   Reading file: D:\a\ALLY-OS1\ALLY-OS1\ALLY-OS\AllyOS\installer\side.bmp
+Reading file (WizardSmallImageFile)
+   Reading file: D:\a\ALLY-OS1\ALLY-OS1\ALLY-OS\AllyOS\installer\small.bmp
+Preparing Setup program executable
+   Verification successful
+   Updating icons and style (SetupCustomStyle.e32)
+   Updating version info (SetupCustomStyle.e32)
+Determining language code pages
+Parsing [Languages] section, line 38
+   Reading file: C:\Program Files (x86)\Inno Setup 6\Languages\Turkish.isl
+   Messages in script file
+Reading default messages from Default.isl
+Parsing [Languages] section, line 38
+   Reading file: C:\Program Files (x86)\Inno Setup 6\Languages\Turkish.isl
+Parsing [LangOptions], [Messages], and [CustomMessages] sections
+   Messages in script file
+Reading [Code] section
+Parsing [Tasks] section, line 41
+Parsing [Tasks] section, line 42
+Parsing [Icons] section, line 48
+Parsing [Icons] section, line 49
+Parsing [Registry] section, line 52
+Parsing [Registry] section, line 54
+Parsing [Run] section, line 57
+Parsing [Run] section, line 59
+Parsing [UninstallRun] section, line 62
+Parsing [Files] section, line 45
+Compiling [Code] section
+Creating setup files
+   Verification successful
+   Updating icons (Setup.exe)
+   Compressing: D:\a\ALLY-OS1\ALLY-OS1\ALLY-OS\AllyOS\installer\..\publish\AllyOS.exe
+   Compressing Setup program executable
+   Updating version info (Setup.exe)
+   Updating manifest (Setup.exe)
+
+
+Successful compile (33.750 sec). Resulting Setup program filename is:
+D:\a\ALLY-OS1\ALLY-OS1\ALLY-OS\AllyOS\dist\ALLY-OS-SETUP.exe

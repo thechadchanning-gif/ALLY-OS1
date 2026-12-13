@@ -1,0 +1,4 @@
+2026-12-13 19:08:23 ERROR brightness: System.Management.ManagementException: Not supported 
+   at System.Management.ManagementException.ThrowWithExtendedInfo(ManagementStatus errorCode)
+   at System.Management.ManagementObjectCollection.ManagementObjectEnumerator.MoveNext()
+   at AllyOS.Services.Native.GetBrightness()
