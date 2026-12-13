@@ -1,0 +1,42 @@
+name: ALLY OS son
+on:
+  push:
+    paths: [".github/workflows/son.yml", "ALLY-OS/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  setup:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    env:
+      VERSION: 2.1.${{ github.run_number }}
+      GH_TOKEN: ${{ github.token }}
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - run: choco upgrade innosetup -y --no-progress
+      - name: Derle
+        run: ./ALLY-OS/AllyOS/build.ps1 -Version $env:VERSION -UpdateRepo $env:GITHUB_REPOSITORY *>&1 | Tee-Object "$env:RUNNER_TEMP/derleme.txt"
+      - name: Test
+        run: ./ALLY-OS/AllyOS/installer/test.ps1 *>&1 | Tee-Object "$env:RUNNER_TEMP/test.txt"
+      - name: Kayit
+        if: always()
+        run: |
+          $d = "$env:RUNNER_TEMP/kayit"
+          New-Item -ItemType Directory -Force $d | Out-Null
+          Copy-Item "$env:RUNNER_TEMP/*.txt" $d -ErrorAction SilentlyContinue
+          Copy-Item ALLY-OS/AllyOS/test-output/* $d -ErrorAction SilentlyContinue
+          Set-Content "$d/durum.txt" "${{ job.status }} $env:VERSION"
+          Set-Location $d
+          git init -q
+          git add -A
+          git -c user.name=ci -c user.email=ci@example.com commit -qm kayit
+          git push -qf "https://x-access-token:$env:GH_TOKEN@github.com/$env:GITHUB_REPOSITORY" HEAD:refs/heads/ci-log
+      - name: Yayinla
+        run: gh release create "v$env:VERSION" ALLY-OS/AllyOS/dist/ALLY-OS-SETUP.exe --title "ALLY OS $env:VERSION" --notes "Indir ve cift tikla." --latest
